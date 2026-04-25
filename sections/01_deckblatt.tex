@@ -1,16 +1,26 @@
 % --- Deckblatt ---
 \vspace*{3cm}
 
-\begin{flushleft}
+\begin{minipage}[t]{0.6\textwidth}
+    \vspace{0pt} % Alignment fix
     {\Huge \textbf{\textcolor{HeaderGray}{Felix Muster}}}\\[0.5em]
     {\LARGE \textcolor{TextGray}{Wohnungsbewerbung}}
-\end{flushleft}
+\end{minipage}%
+\begin{minipage}[t]{0.4\textwidth}
+    \vspace{0pt} % Alignment fix
+    \begin{flushright}
+        % Platzhalter für das Foto
+        \dummyphoto
+    \end{flushright}
+\end{minipage}
 
 \vspace{2cm}
 
 \noindent\textcolor{LineGray}{\rule{\textwidth}{0.6pt}}
 
 \vspace{2cm}
+
+{\Large \textbf{\textcolor{HeaderGray}{Kontaktdaten}}}\\[1em]
 
 % Zweispaltiges Layout für Kontaktdaten
 \begin{minipage}[t]{0.5\textwidth}
@@ -25,6 +35,12 @@
     12345 Musterstadt \\[1.5em]
     \textcolor{TextGray}{\textbf{Email}}\\[0.3em]
     felix.muster@email.de
+\end{minipage}
+\begin{minipage}[t]{0.5\textwidth}
+    \textcolor{TextGray}{\textbf{Website}}\\[0.3em]
+    www.felix-muster.de \\[1.5em]
+    % \textcolor{TextGray}{\textbf{LinkedIn}}\\[0.3em]
+    % linkedin.com/in/felix-muster
 \end{minipage}
 
 \vfill
