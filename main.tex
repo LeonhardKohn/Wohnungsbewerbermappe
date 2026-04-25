@@ -1,0 +1,74 @@
+\documentclass[11pt, a4paper]{article}
+
+% --- Pakete ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage[left=2.5cm, right=2.5cm, top=3cm, bottom=3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage[most]{tcolorbox}
+\usepackage{helvet} % Serifenlose Schriftart
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{titlesec}
+\usepackage{parskip}
+
+% --- Farben definieren (aus den Vorlagen) ---
+\definecolor{HeaderGray}{HTML}{333333}
+\definecolor{TextGray}{HTML}{555555}
+\definecolor{LineGray}{HTML}{E0E0E0}
+\definecolor{AccentGreen}{HTML}{355E44} % Das dunkle Grün der Balken
+\definecolor{BoxGray}{HTML}{F9FAFA}
+\definecolor{BorderGray}{HTML}{EAEDED}
+
+% --- Eigene Befehle & Umgebungen ---
+
+% Box für die Tabellen (abgerundete Ecken, leicht grauer Hintergrund)
+\newtcolorbox{infobox}{
+    colback=BoxGray,
+    colframe=BorderGray,
+    arc=3mm,
+    boxrule=0.8pt,
+    left=8pt, right=8pt, top=8pt, bottom=8pt,
+    width=\textwidth
+}
+
+% Eigener Befehl für die Überschriften mit dem grünen Balken
+\newcommand{\cvsection}[1]{
+    \vspace{2em}
+    \noindent
+    \textcolor{AccentGreen}{\rule[-0.2em]{0.3em}{1.2em}} \hspace{0.5em}
+    {\Large \textbf{\textcolor{HeaderGray}{#1}}}
+    \vspace{1em}\par
+}
+
+% Trennlinie für Header
+\newcommand{\headerline}{
+    \par\vspace{1em}
+    \noindent\textcolor{LineGray}{\rule{\textwidth}{0.6pt}}
+    \par\vspace{2em}
+}
+
+% Platzhalter für das Foto
+\newcommand{\dummyphoto}{
+    \begin{tcolorbox}[colback=gray!20, colframe=gray!50, width=4cm, height=5cm, halign=center, valign=center, arc=2mm]
+        \textcolor{gray!70}{Foto \\ Platzhalter}
+    \end{tcolorbox}
+}
+
+\begin{document}
+\pagestyle{empty} % Keine Seitenzahlen
+
+% --- Einbinden der einzelnen Abschnitte ---
+\input{sections/01_deckblatt}
+\newpage
+\input{sections/02_anschreiben}
+\newpage
+\input{sections/03_profil}
+\newpage
+\input{sections/04_selbstauskunft}
+\newpage
+\input{sections/05_anlagen}
+
+\end{document}
